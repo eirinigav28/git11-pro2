@@ -8,6 +8,11 @@ public class Main {
         System.out.println("Join us and learn java Programming");
     }
 
+    public static int add(int a, int b) {
+
+        return a + b;
+    }
+
     public static int sub(int a, int b) {
 
         return a - b;
