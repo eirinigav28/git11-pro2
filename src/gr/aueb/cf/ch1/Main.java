@@ -7,6 +7,7 @@ public class Main {
         System.out.println("Hello Coding Factory");
         System.out.println("Welcome to javaScript Programming");
         System.out.println("Join us and learn java Programming");
+        System.out.println("I am the best programmer");
     }
 
     public static int add(int a, int b) {
